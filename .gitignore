@@ -1,0 +1,3 @@
+mongoenv/
+__pycache__/
+.env
